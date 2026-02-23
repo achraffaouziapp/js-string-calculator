@@ -1,0 +1,23 @@
+{
+  "name": "js-string-calculator",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aunimhsn/js-string-calculator.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/aunimhsn/js-string-calculator/issues"
+  },
+  "homepage": "https://github.com/aunimhsn/js-string-calculator#readme",
+  "devDependencies": {
+    "vitest": "^4.0.18"
+  }
+}
